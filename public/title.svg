@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="200" height="200">
+
+  <!-- Outer pulse ring (brighter, stronger) -->
+  <circle cx="160" cy="160" r="118"
+    stroke="#0BB4FF"
+    stroke-width="12"
+    fill="none"
+    opacity="0.95"/>
+
+  <!-- Geometric nova (enhanced contrast) -->
+  <g stroke="#00AEEF" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M160 50 L210 160 L160 270 L110 160 Z" opacity="1"/>
+    <circle cx="160" cy="160" r="46"
+      stroke="#27CFFF"
+      stroke-width="9"/>
+  </g>
+
+  <!-- Spark nucleus (strong inner core) -->
+  <circle cx="160" cy="160" r="22" fill="#14C3FF"/>
+
+  <!-- Radiant micro-dots (brighter for light background) -->
+  <circle cx="160" cy="28" r="7" fill="#A8F1FF"/>
+  <circle cx="160" cy="292" r="7" fill="#A8F1FF"/>
+  <circle cx="292" cy="160" r="7" fill="#A8F1FF"/>
+  <circle cx="28"  cy="160" r="7" fill="#A8F1FF"/>
+
+</svg>
